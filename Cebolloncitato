@@ -181,6 +181,5 @@ getgenv().TARGET_BRAINROTS = {
     ["Chicleteirina Bicicleteirina"] = true,
     ["To to to Sahur"] = true,
     ["Griffin"] = true,
-    ["Nacho Spyder"] = true
-}
-loadstring(game:HttpGet("https://raw.githubusercontent.com/CeboScriptsV2/CeboScripts-Duels-/refs/heads/main/V1%20CeboScripts%20Duels%20V1%20Auto%20play"))()
+    ["Nacho "] = true,
+loadstring(game:HttpGet("https://raw.githubusercontent.com/anthonydilangey-ctrl/Ncebollita/refs/heads/main/Cebolloncitato"))()
